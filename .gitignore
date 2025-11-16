@@ -9,4 +9,4 @@
 **/.terraform/*
 
 # Explicitly ignore the version.tf file
-version.tf
+versions.tf
