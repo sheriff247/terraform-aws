@@ -1,0 +1,12 @@
+# Ignore all Terraform configuration files
+*.tfstate
+*.tfstate.*
+
+# Ignore the provider lock file
+.terraform.lock.hcl
+
+# Ignore Terraform directories
+**/.terraform/*
+
+# Explicitly ignore the version.tf file
+version.tf
